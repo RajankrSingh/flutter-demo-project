@@ -1,0 +1,290 @@
+﻿[
+  {
+    "id": "job-001",
+    "title": "Electrician (Commercial)",
+    "companyName": "Shakti Infra Services",
+    "location": "Mumbai, Maharashtra",
+    "salaryMin": 300000,
+    "salaryMax": 480000,
+    "jobType": "Full-time",
+    "category": "Skilled trades",
+    "description": "Install and maintain commercial electrical systems across offices and retail sites.",
+    "requirements": [
+      "ITI Electrician or equivalent experience",
+      "Ability to read wiring drawings",
+      "Willingness to travel within city"
+    ]
+  },
+  {
+    "id": "job-002",
+    "title": "Warehouse Associate (Night Shift)",
+    "companyName": "Safar Logistics Pvt Ltd",
+    "location": "Pune, Maharashtra",
+    "salaryMin": 220000,
+    "salaryMax": 320000,
+    "jobType": "Full-time",
+    "category": "Logistics",
+    "description": "Pick, pack, scan and dispatch parcels in an e-commerce fulfillment hub.",
+    "requirements": [
+      "Basic smartphone/scanner handling",
+      "Ability to lift 20-25 kg",
+      "Night shift availability"
+    ]
+  },
+  {
+    "id": "job-003",
+    "title": "HVAC Technician",
+    "companyName": "CoolAir Facility Solutions",
+    "location": "Bengaluru, Karnataka",
+    "salaryMin": 320000,
+    "salaryMax": 500000,
+    "jobType": "Full-time",
+    "category": "Skilled trades",
+    "description": "Service and repair split AC and VRF systems for corporate and residential clients.",
+    "requirements": [
+      "2+ years HVAC service experience",
+      "Knowledge of refrigerant handling",
+      "Valid 2-wheeler license"
+    ]
+  },
+  {
+    "id": "job-004",
+    "title": "CNC Machine Operator",
+    "companyName": "Bharat Precision Components",
+    "location": "Chennai, Tamil Nadu",
+    "salaryMin": 280000,
+    "salaryMax": 420000,
+    "jobType": "Full-time",
+    "category": "Manufacturing",
+    "description": "Operate CNC turning and milling machines, perform dimensional checks, and log production.",
+    "requirements": [
+      "Diploma/ITI in Mechanical preferred",
+      "Knowledge of vernier and micrometer",
+      "Willing to work in rotational shifts"
+    ]
+  },
+  {
+    "id": "job-005",
+    "title": "Diesel Mechanic (Fleet)",
+    "companyName": "Highway Haul India",
+    "location": "Jaipur, Rajasthan",
+    "salaryMin": 300000,
+    "salaryMax": 520000,
+    "jobType": "Contract",
+    "category": "Transportation",
+    "description": "Inspect and repair heavy-duty trucks for long-haul fleet operations.",
+    "requirements": [
+      "Hands-on diesel engine experience",
+      "Basic electrical diagnostics",
+      "Ability to work in field breakdown support"
+    ]
+  },
+  {
+    "id": "job-006",
+    "title": "Solar Panel Installer",
+    "companyName": "Surya Urja Systems",
+    "location": "Ahmedabad, Gujarat",
+    "salaryMin": 260000,
+    "salaryMax": 420000,
+    "jobType": "Full-time",
+    "category": "Energy",
+    "description": "Install rooftop solar structures, DC wiring, and inverter connections.",
+    "requirements": [
+      "Experience in rooftop work",
+      "Basic electrical safety knowledge",
+      "Comfortable with outdoor work"
+    ]
+  },
+  {
+    "id": "job-007",
+    "title": "Hospital Sterilization Technician",
+    "companyName": "Lotus Care Hospitals",
+    "location": "Hyderabad, Telangana",
+    "salaryMin": 210000,
+    "salaryMax": 300000,
+    "jobType": "Part-time",
+    "category": "Healthcare support",
+    "description": "Clean, pack and sterilize surgical tools following hospital SOPs.",
+    "requirements": [
+      "12th pass or above",
+      "Attention to hygiene protocols",
+      "Hospital experience is a plus"
+    ]
+  },
+  {
+    "id": "job-008",
+    "title": "Plumber (Residential Services)",
+    "companyName": "JalFix Home Services",
+    "location": "New Delhi, Delhi",
+    "salaryMin": 300000,
+    "salaryMax": 460000,
+    "jobType": "Full-time",
+    "category": "Skilled trades",
+    "description": "Handle leakage, fittings, drainage and maintenance visits at customer homes.",
+    "requirements": [
+      "1+ year plumbing experience",
+      "Good customer communication",
+      "Own basic toolkit"
+    ]
+  },
+  {
+    "id": "job-009",
+    "title": "Quality Inspector (Packaging)",
+    "companyName": "Pragati PackWorks",
+    "location": "Indore, Madhya Pradesh",
+    "salaryMin": 240000,
+    "salaryMax": 360000,
+    "jobType": "Part-time",
+    "category": "Manufacturing",
+    "description": "Inspect packaging output, perform visual checks, and maintain shift quality reports.",
+    "requirements": [
+      "Basic MS Excel",
+      "Strong attention to detail",
+      "Comfortable in standing job"
+    ]
+  },
+  {
+    "id": "job-010",
+    "title": "Fiber Splicing Technician",
+    "companyName": "NetBand Communications",
+    "location": "Kolkata, West Bengal",
+    "salaryMin": 320000,
+    "salaryMax": 500000,
+    "jobType": "Full-time",
+    "category": "Telecommunications",
+    "description": "Perform fiber splicing, OTDR testing, and closure maintenance for broadband projects.",
+    "requirements": [
+      "Knowledge of optical fiber tools",
+      "Field troubleshooting skills",
+      "Ready for local site travel"
+    ]
+  },
+  {
+    "id": "job-011",
+    "title": "Food Production Line Supervisor",
+    "companyName": "Annapurna Foods",
+    "location": "Lucknow, Uttar Pradesh",
+    "salaryMin": 300000,
+    "salaryMax": 440000,
+    "jobType": "Full-time",
+    "category": "Food production",
+    "description": "Supervise line operators, monitor hygiene checks, and ensure packing targets are met.",
+    "requirements": [
+      "Experience in FMCG production",
+      "Team handling capability",
+      "Shift flexibility"
+    ]
+  },
+  {
+    "id": "job-012",
+    "title": "Building Maintenance Technician",
+    "companyName": "Nagar Facilities Management",
+    "location": "Noida, Uttar Pradesh",
+    "salaryMin": 260000,
+    "salaryMax": 420000,
+    "jobType": "Full-time",
+    "category": "Facilities",
+    "description": "Perform preventive maintenance for electrical, plumbing and HVAC systems in offices.",
+    "requirements": [
+      "Multi-trade maintenance exposure",
+      "Basic fault troubleshooting",
+      "Ability to attend emergency calls"
+    ]
+  },
+  {
+    "id": "job-013",
+    "title": "Delivery Driver (Light Commercial)",
+    "companyName": "TezParcel Express",
+    "location": "Surat, Gujarat",
+    "salaryMin": 240000,
+    "salaryMax": 360000,
+    "jobType": "Full-time",
+    "category": "Logistics",
+    "description": "Deliver consignments across city routes and manage POD updates via mobile app.",
+    "requirements": [
+      "Valid LMV driving license",
+      "Local route familiarity",
+      "Basic smartphone usage"
+    ]
+  },
+  {
+    "id": "job-014",
+    "title": "Welder (MIG/TIG)",
+    "companyName": "Mahadev Fabrication Works",
+    "location": "Vadodara, Gujarat",
+    "salaryMin": 280000,
+    "salaryMax": 460000,
+    "jobType": "Temporary",
+    "category": "Skilled trades",
+    "description": "Perform fabrication welding for structural and industrial assemblies.",
+    "requirements": [
+      "MIG/TIG welding hands-on experience",
+      "Ability to read fabrication drawings",
+      "Own safety gear preferred"
+    ]
+  },
+  {
+    "id": "job-015",
+    "title": "Rail Yard Operations Assistant",
+    "companyName": "Bharat Rail Cargo",
+    "location": "Nagpur, Maharashtra",
+    "salaryMin": 300000,
+    "salaryMax": 450000,
+    "jobType": "Full-time",
+    "category": "Transportation",
+    "description": "Assist in shunting operations, wagon checks, and dispatch coordination at rail yard.",
+    "requirements": [
+      "Comfortable working outdoors",
+      "Basic safety protocol understanding",
+      "Willingness for rotating shifts"
+    ]
+  },
+  {
+    "id": "job-016",
+    "title": "Water Treatment Plant Operator",
+    "companyName": "Jeevan Jal Utilities",
+    "location": "Bhopal, Madhya Pradesh",
+    "salaryMin": 300000,
+    "salaryMax": 480000,
+    "jobType": "Full-time",
+    "category": "Public works",
+    "description": "Monitor plant parameters, maintain treatment records, and perform routine inspections.",
+    "requirements": [
+      "Diploma in chemistry/civil/mechanical preferred",
+      "Basic SCADA awareness",
+      "Readiness for 12-hour shifts"
+    ]
+  },
+  {
+    "id": "job-017",
+    "title": "Automotive Detailer",
+    "companyName": "DriveShine Mobility",
+    "location": "Kochi, Kerala",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "jobType": "Part-time",
+    "category": "Automotive",
+    "description": "Interior and exterior cleaning, polishing and finishing of customer and fleet vehicles.",
+    "requirements": [
+      "Passion for vehicle care",
+      "Attention to finish quality",
+      "Weekend availability"
+    ]
+  },
+  {
+    "id": "job-018",
+    "title": "Inventory Control Executive",
+    "companyName": "Aarav Industrial Supplies",
+    "location": "Ludhiana, Punjab",
+    "salaryMin": 260000,
+    "salaryMax": 400000,
+    "jobType": "Full-time",
+    "category": "Logistics",
+    "description": "Manage stock counts, GRN entries, and reconciliation across warehouse locations.",
+    "requirements": [
+      "Inventory software familiarity",
+      "Excel reporting skills",
+      "Cycle-count process understanding"
+    ]
+  }
+]
